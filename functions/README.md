@@ -1,6 +1,6 @@
-# JavaScript Practice
+# JavaScript Functions Practice
 
-A personal collection of JavaScript learning and practice exercises.
+A personal collection of Functions learning and practice exercises.
 
 > **Note:** This repository contains hands-on practice code written while learning JavaScript concepts. It is **not** a finished application or production library.
 
